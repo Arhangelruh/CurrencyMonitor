@@ -1,10 +1,10 @@
 <Solution>
-  <Project Path="CurrencyMonitorApplication.Domain/CurrencyMonitorApplication.Domain.csproj" Id="f5019df3-fb66-4053-96e0-0a0b95a6fe89" />
   <Project Path="src/CurrencyMonitorService/CurrencyMonitorService.Application/CurrencyMonitorService.Application.csproj" Id="1fa2f0a3-52e6-4fd6-9a24-4aae03b65d58" />
   <Project Path="src/CurrencyMonitorService/CurrencyMonitorService.Domain/CurrencyMonitorService.Domain.csproj" Id="70246a0f-1348-4cb8-b353-6ba80dbfcdb8" />
   <Project Path="src/CurrencyMonitorService/CurrencyMonitorService.Infrastructure/CurrencyMonitorService.Infrastructure.csproj" Id="32f5bafe-2503-4f34-a15b-da8835ce637b" />
   <Project Path="src/CurrencyMonitorService/CurrencyMonitorService.Worker/CurrencyMonitorService.Worker.csproj" Id="96f916c7-f8a3-4831-a546-36a4090b0afd" />
   <Project Path="src/CurrencyMonitorWeb/CurrencyMonitorApplication.Application/CurrencyMonitorApplication.Application.csproj" Id="6e0c1c9e-3c3a-43f1-8a95-34be90551a50" />
+  <Project Path="src/CurrencyMonitorWeb/CurrencyMonitorApplication.Domain/CurrencyMonitorApplication.Domain.csproj" />
   <Project Path="src/CurrencyMonitorWeb/CurrencyMonitorApplication.Infrastructure/CurrencyMonitorApplication.Infrastructure.csproj" Id="a926a66e-b559-45f9-9536-d1083096fbdf" />
   <Project Path="src/CurrencyMonitorWeb/CurrencyMonitorApplication.Web/CurrencyMonitorApplication.Web.csproj" Id="ac121cef-ac42-4d18-b539-2d0a1f26a02f" />
 </Solution>
