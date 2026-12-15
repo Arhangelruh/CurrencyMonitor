@@ -15,7 +15,7 @@
 		/// <summary>
 		/// Navigate to Departments.
 		/// </summary>
-		public Departments Department { get; set; } = null!;
+		public Department Department { get; set; } = null!;
 
 		/// <summary>
 		/// Currency identifier.
@@ -25,16 +25,16 @@
 		/// <summary>
 		/// Navigate to Currencies.
 		/// </summary>
-		public Currencies Currency { get; set; } = null!;
+		public Currency Currency { get; set; } = null!;
 
 		/// <summary>
 		/// Request identifier.
 		/// </summary>
-		public int RequestId { get; set; }
+		public long RequestId { get; set; }
 
 		/// <summary>
 		/// Navigate to Currencies.
 		/// </summary>
-		public Requests Request { get; set; } = null!;
+		public Request Request { get; set; } = null!;
 	}
 }

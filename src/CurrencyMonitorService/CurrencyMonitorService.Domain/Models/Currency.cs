@@ -1,19 +1,19 @@
 ﻿namespace CurrencyMonitorService.Domain.Models
 {
-	public class Requests
+	public class Currency
 	{
 		/// <summary>
-		/// Request Id.
+		/// Currency Id.
 		/// </summary>
-		public long Id { get; set; }
+		public int Id { get; set; }
 
 		/// <summary>
-		/// Request time.
+		/// Currency name.
 		/// </summary>
-		public DateTimeOffset RequestTime { get; set; }
+		public string CurrencyName { get; set; } = null!;
 
 		/// <summary>
-		/// Navigation to Currency history.
+		/// Navigation to CurrencyHistory.
 		/// </summary>
 		public ICollection<CurrencyHistory> CurrenciesHistory { get; set; } = null!;
 	}

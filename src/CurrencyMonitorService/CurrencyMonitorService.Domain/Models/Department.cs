@@ -1,6 +1,6 @@
 ﻿namespace CurrencyMonitorService.Domain.Models
 {
-	public class Departments
+	public class Department
 	{
 		/// <summary>
 		/// Department id.

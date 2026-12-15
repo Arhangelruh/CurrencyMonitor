@@ -15,12 +15,12 @@
 		/// <summary>
 		/// Navigate to department.
 		/// </summary>
-		public Departments Department { get; set; } = null!;
+		public Department Department { get; set; } = null!;
 
 		/// <summary>
 		/// Shifts name.
 		/// </summary>
-		public string Name { get; set; } = null!;
+		public string? Name { get; set; }
 
 		/// <summary>
 		/// Start non standart shift.
@@ -31,5 +31,10 @@
 		/// End non standart shift
 		/// </summary>
 		public DateOnly ToDate { get; set; }
+
+		/// <summary>
+		/// Navigation to non standart days shifts.
+		/// </summary>
+		public ICollection<NonStandartAvailabilityDay>? NonStandartAvailabilityDays { get; set; }
 	}
 }

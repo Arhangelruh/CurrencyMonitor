@@ -15,7 +15,7 @@
 		/// <summary>
 		/// Navigate to department.
 		/// </summary>
-		public Departments Department { get; set; } = null!;
+		public Department Department { get; set; } = null!;
 
 		/// <summary>
 		/// Day of week code.
